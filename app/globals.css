@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #0f172a;
+    --foreground: #f1f5f9;
+    --card: #1e293b;
+    --card-foreground: #f1f5f9;
+    --primary: #06b6d4;
+    --primary-foreground: #0f172a;
+    --secondary: #0ea5e9;
+    --secondary-foreground: #0f172a;
+    --destructive: #ef4444;
+    --destructive-foreground: #f1f5f9;
+    --muted: #64748b;
+    --muted-foreground: #cbd5e1;
+    --accent: #06b6d4;
+    --accent-foreground: #0f172a;
+    --border: #334155;
+    --input: #1e293b;
+    --ring: #06b6d4;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: #0f172a;
+    --foreground: #f1f5f9;
+    --card: #1e293b;
+    --card-foreground: #f1f5f9;
+    --primary: #06b6d4;
+    --primary-foreground: #0f172a;
+    --secondary: #0ea5e9;
+    --secondary-foreground: #0f172a;
+    --destructive: #ef4444;
+    --destructive-foreground: #f1f5f9;
+    --muted: #64748b;
+    --muted-foreground: #cbd5e1;
+    --accent: #06b6d4;
+    --accent-foreground: #0f172a;
+    --border: #334155;
+    --input: #1e293b;
+    --ring: #06b6d4;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
